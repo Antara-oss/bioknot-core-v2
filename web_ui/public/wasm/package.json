@@ -1,0 +1,15 @@
+{
+  "name": "bioknot_wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "bioknot_wasm_bg.wasm",
+    "bioknot_wasm.js",
+    "bioknot_wasm.d.ts"
+  ],
+  "main": "bioknot_wasm.js",
+  "types": "bioknot_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

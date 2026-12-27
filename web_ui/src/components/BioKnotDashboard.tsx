@@ -136,7 +136,7 @@ export default function BioKnotDashboard() {
   };
 
   const foldSequenceChunk = async (seq: string): Promise<string> => {
-    const response = await fetch('http://127.0.0.1:8000/fold_pdb', {
+    const response = await fetch('https://api.esmatlas.com/foldSequence/v1/pdb/', {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain' },
       body: seq,
@@ -176,7 +176,7 @@ export default function BioKnotDashboard() {
           setPdbString(pdbData);
           render3DStructure(pdbData);
         } catch (foldErr) {
-          console.warn('No PDB homolog found; proceeding with sequence-only ESM-2 35M classification:', foldErr);
+          console.warn('No PDB homolog found; proceeding with sequence-only ESM-2 650M classification:', foldErr);
           setPdbString("");
           if (viewerRef.current) viewerRef.current.innerHTML = '';
         }
@@ -203,21 +203,41 @@ export default function BioKnotDashboard() {
 
         // Always run the live RARE_EXPANDED_703 stacking ensemble backend
         try {
-          const mlResp = await fetch('http://127.0.0.1:8000/predict_custom', {
+          const API_BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://antara-oss-bioknot-core-api.hf.space').replace(/\/$/, '');
+          const callResp = await fetch(`${API_BASE}/gradio_api/call/predict`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ sequence: cleanSeq }),
+            body: JSON.stringify({ data: [cleanSeq] }),
           });
-          if (mlResp.ok) {
-            const mlData = await mlResp.json();
+          let mlData: any = null;
+          if (callResp.ok) {
+            const { event_id } = await callResp.json();
+            const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict/${event_id}`);
+            const sseText = await sseResp.text();
+            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:'));
+            if (dataLine) {
+              const parsed = JSON.parse(dataLine.slice(5).trim());
+              const probs = parsed?.[0] || {};
+              const entries = Object.entries(probs).filter(([, v]) => typeof v === 'number') as [string, number][];
+              if (entries.length > 0) {
+                entries.sort((a, b) => b[1] - a[1]);
+                mlData = {
+                  predicted_knot: entries[0][0],
+                  confidence: entries[0][1],
+                  probabilities: probs,
+                };
+              }
+            }
+          }
+          if (mlData) {
             const confPct = (mlData.confidence * 100).toFixed(1);
             res.knot_type = `${mlData.predicted_knot} (${confPct}%)`;
             setMlPred(mlData.predicted_knot);
             setMlProbs(mlData.probabilities || null);
             setStatusInfo(
               pdbData
-                ? "Analysis complete — RCSB PDB structure + ESM-2 35M ensemble."
-                : "No experimental PDB homolog found — showing sequence-only ESM-2 35M classification."
+                ? "Analysis complete — RCSB PDB structure + ESM-2 650M ensemble."
+                : "No experimental PDB homolog found — showing sequence-only ESM-2 650M classification."
             );
             const isKnotted = !mlData.predicted_knot.includes('Unknot');
             (res as any).is_entangled = isKnotted;
@@ -401,7 +421,7 @@ export default function BioKnotDashboard() {
           <div>
             <div className="flex items-center justify-between mb-6">
               <div>
-                <h2 className="text-lg font-semibold text-slate-200">ESM-2 35M + WASM Analytics</h2>
+                <h2 className="text-lg font-semibold text-slate-200">ESM-2 650M + WASM Analytics</h2>
                 <div className="text-[11px] font-mono text-slate-400 mt-0.5">
                   RARE_EXPANDED_703 (N=703, 5-fold OOF) · Gate AUC 0.9736 · MCC 0.8238 · Macro-F1 0.8984 · Unseen UniProt 11/12
                 </div>
@@ -445,7 +465,7 @@ export default function BioKnotDashboard() {
                   </div>
                 )}
                 <div className="pt-1.5 border-t border-slate-800/80 text-[10px] text-slate-500 leading-relaxed">
-                  Sequence-only ESM-2 35M OOF stack. Full-length chains required; truncated fragments and unseen rare-knot superfamilies (notably 4_1) may show reduced cross-family generalization.
+                  Sequence-only ESM-2 650M OOF stack. Full-length chains required; truncated fragments and unseen rare-knot superfamilies (notably 4_1) may show reduced cross-family generalization.
                 </div>
               </div>
             )}
