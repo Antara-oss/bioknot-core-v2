@@ -210,7 +210,10 @@ export default function BioKnotDashboard() {
             body: JSON.stringify({ sequence: cleanSeq }),
           });
           let mlData: any = null;
-          if (callResp.ok) {
+          if (!callResp.ok) {
+            const errText = await callResp.text();
+            setStatusInfo(`/api/predict HTTP ${callResp.status}: ${errText.slice(0, 120)}`);
+          } else {
             const payload = await callResp.json();
             if (payload?.probabilities) {
               const probs = payload.probabilities;
