@@ -456,7 +456,7 @@ export default function BioKnotDashboard() {
               <div>
                 <h2 className="text-lg font-semibold text-slate-200">ESM-2 650M + WASM Analytics</h2>
                 <div className="text-[11px] font-mono text-slate-400 mt-0.5">
-                  BioKnot-Core v2 (N=1,500, 5-fold OOF) · Acc 96.7% · MCC 0.9348 · Macro-F1 0.9609
+                  BioKnot-Core v2 (N=1,500, 5-fold OOF) · Acc 97.20% · MCC 0.9440 · Macro-F1 0.9636
                 </div>
               </div>
               {activeReport && (
