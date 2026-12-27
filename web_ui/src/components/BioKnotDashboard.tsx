@@ -218,6 +218,8 @@ export default function BioKnotDashboard() {
                 entries.sort((a, b) => b[1] - a[1]);
                 mlData = {
                   predicted_knot: entries[0][0],
+                  knot_type: entries[0][0],
+                  is_knotted: !entries[0][0].startsWith('0_1'),
                   confidence: entries[0][1],
                   probabilities: probs,
                 };
@@ -310,6 +312,8 @@ export default function BioKnotDashboard() {
                 entries.sort((a, b) => b[1] - a[1]);
                 setActiveReport({
                   predicted_knot: entries[0][0],
+                  knot_type: entries[0][0],
+                  is_knotted: !entries[0][0].startsWith('0_1'),
                   confidence: entries[0][1],
                   probabilities: probs,
                   is_knotted: !entries[0][0].startsWith('0_1'),
