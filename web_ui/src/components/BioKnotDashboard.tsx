@@ -316,7 +316,6 @@ export default function BioKnotDashboard() {
                   is_knotted: !entries[0][0].startsWith('0_1'),
                   confidence: entries[0][1],
                   probabilities: probs,
-                  is_knotted: !entries[0][0].startsWith('0_1'),
                   ml_source: 'ESM-2 650M (Hugging Face ZeroGPU)',
                 } as any);
                 setStatusInfo(`Classified sequence (${cleanSeq.length} AA) via ESM-2 650M ZeroGPU (3D folding skipped — ESMFold HTTP 410).`);
