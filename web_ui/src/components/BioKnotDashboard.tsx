@@ -423,7 +423,7 @@ export default function BioKnotDashboard() {
               <div>
                 <h2 className="text-lg font-semibold text-slate-200">ESM-2 650M + WASM Analytics</h2>
                 <div className="text-[11px] font-mono text-slate-400 mt-0.5">
-                  RARE_EXPANDED_703 (N=703, 5-fold OOF) · Gate AUC 0.9736 · MCC 0.8238 · Macro-F1 0.8984 · Unseen UniProt 11/12
+                  BioKnot-Core v2 (N=1,500, 5-fold OOF) · Acc 96.7% · MCC 0.9348 · Macro-F1 0.9609
                 </div>
               </div>
               {activeReport && (
