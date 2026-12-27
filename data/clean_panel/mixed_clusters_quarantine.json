@@ -1,0 +1,30 @@
+[
+  {
+    "id": "3J7Y_5",
+    "cluster_rep": "3J7Y_5|3_1",
+    "topology": "3_1",
+    "length": 311,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "10PX_1F",
+    "cluster_rep": "3J7Y_5|3_1",
+    "topology": "0_1",
+    "length": 210,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_OO",
+    "cluster_rep": "11IQ_OO|0_1",
+    "topology": "0_1",
+    "length": 100,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "4V7H_BE",
+    "cluster_rep": "11IQ_OO|0_1",
+    "topology": "3_1",
+    "length": 96,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  }
+]

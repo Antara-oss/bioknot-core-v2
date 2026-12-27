@@ -1,0 +1,2235 @@
+[
+  {
+    "id": "11IQ_gg",
+    "cluster_rep": "11IQ_gg|0_1",
+    "topology": "0_1",
+    "length": 124,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12OA_A",
+    "cluster_rep": "12OA_A|0_1",
+    "topology": "0_1",
+    "length": 380,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12NV_A",
+    "cluster_rep": "12OA_A|0_1",
+    "topology": "0_1",
+    "length": 343,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_I",
+    "cluster_rep": "10YE_I|0_1",
+    "topology": "0_1",
+    "length": 147,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_UU",
+    "cluster_rep": "11IQ_UU|0_1",
+    "topology": "0_1",
+    "length": 101,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10EI_A",
+    "cluster_rep": "10EI_A|0_1",
+    "topology": "0_1",
+    "length": 388,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13LZ_A",
+    "cluster_rep": "13LZ_A|0_1",
+    "topology": "0_1",
+    "length": 331,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1U",
+    "cluster_rep": "10PX_1U|0_1",
+    "topology": "0_1",
+    "length": 118,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10SB_A",
+    "cluster_rep": "10SB_A|0_1",
+    "topology": "0_1",
+    "length": 122,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10RY_A",
+    "cluster_rep": "10RY_A|0_1",
+    "topology": "0_1",
+    "length": 302,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_FF",
+    "cluster_rep": "11IQ_FF|0_1",
+    "topology": "0_1",
+    "length": 149,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12RH_A",
+    "cluster_rep": "12RH_A|0_1",
+    "topology": "0_1",
+    "length": 138,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_P",
+    "cluster_rep": "10ZD_P|0_1",
+    "topology": "0_1",
+    "length": 149,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1I",
+    "cluster_rep": "10ZD_P|0_1",
+    "topology": "0_1",
+    "length": 148,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_F",
+    "cluster_rep": "10ZD_F|0_1",
+    "topology": "0_1",
+    "length": 206,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1r",
+    "cluster_rep": "10PX_1r|0_1",
+    "topology": "0_1",
+    "length": 88,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CH_U",
+    "cluster_rep": "13CH_U|0_1",
+    "topology": "0_1",
+    "length": 134,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_v",
+    "cluster_rep": "10ZD_v|0_1",
+    "topology": "0_1",
+    "length": 101,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10MN_A",
+    "cluster_rep": "10MN_A|0_1",
+    "topology": "0_1",
+    "length": 319,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_S4",
+    "cluster_rep": "11IQ_S4|0_1",
+    "topology": "0_1",
+    "length": 262,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13PK_A",
+    "cluster_rep": "13PK_A|0_1",
+    "topology": "0_1",
+    "length": 415,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12KY_B",
+    "cluster_rep": "12KY_B|0_1",
+    "topology": "0_1",
+    "length": 171,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12ZR_A",
+    "cluster_rep": "12ZR_A|0_1",
+    "topology": "0_1",
+    "length": 293,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "7QI6_5",
+    "cluster_rep": "7QI6_5|3_1",
+    "topology": "3_1",
+    "length": 125,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "8AXZ_A",
+    "cluster_rep": "8AXZ_A|3_1",
+    "topology": "3_1",
+    "length": 398,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1FUG_A",
+    "cluster_rep": "8AXZ_A|3_1",
+    "topology": "3_1",
+    "length": 383,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "7CWW_A",
+    "cluster_rep": "7CWW_A|3_1",
+    "topology": "3_1",
+    "length": 368,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "6QQM_A",
+    "cluster_rep": "6QQM_A|3_1",
+    "topology": "3_1",
+    "length": 300,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "7PRI_AAA",
+    "cluster_rep": "6QQM_A|3_1",
+    "topology": "3_1",
+    "length": 280,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "6ZR9_A",
+    "cluster_rep": "6QQM_A|3_1",
+    "topology": "3_1",
+    "length": 274,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "7NH8_AAA",
+    "cluster_rep": "6QQM_A|3_1",
+    "topology": "3_1",
+    "length": 260,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "7PLF_AAA",
+    "cluster_rep": "6QQM_A|3_1",
+    "topology": "3_1",
+    "length": 261,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "6QX9_BP",
+    "cluster_rep": "6QX9_BP|3_1",
+    "topology": "3_1",
+    "length": 437,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4QRV_A",
+    "cluster_rep": "4QRV_A|3_1",
+    "topology": "3_1",
+    "length": 363,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2EFV_A",
+    "cluster_rep": "2EFV_A|3_1",
+    "topology": "3_1",
+    "length": 92,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2OFZ_A",
+    "cluster_rep": "2OFZ_A|3_1",
+    "topology": "3_1",
+    "length": 138,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "6EMV_A",
+    "cluster_rep": "6EMV_A|3_1",
+    "topology": "3_1",
+    "length": 197,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "5APG_A",
+    "cluster_rep": "5APG_A|3_1",
+    "topology": "3_1",
+    "length": 185,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "5AP8_A",
+    "cluster_rep": "5APG_A|3_1",
+    "topology": "3_1",
+    "length": 166,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "5C77_A",
+    "cluster_rep": "5C77_A|3_1",
+    "topology": "3_1",
+    "length": 221,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "5A7Y_A",
+    "cluster_rep": "5A7Y_A|3_1",
+    "topology": "3_1",
+    "length": 312,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "5A7Z_A",
+    "cluster_rep": "5A7Y_A|3_1",
+    "topology": "3_1",
+    "length": 269,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4CNG_A",
+    "cluster_rep": "4CNG_A|3_1",
+    "topology": "3_1",
+    "length": 255,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3ILK_A",
+    "cluster_rep": "4CNG_A|3_1",
+    "topology": "3_1",
+    "length": 244,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3KTY_A",
+    "cluster_rep": "4CNG_A|3_1",
+    "topology": "3_1",
+    "length": 173,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4J3C_A",
+    "cluster_rep": "4J3C_A|3_1",
+    "topology": "3_1",
+    "length": 267,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1V6Z_A",
+    "cluster_rep": "4J3C_A|3_1",
+    "topology": "3_1",
+    "length": 228,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3CWO_X",
+    "cluster_rep": "3CWO_X|3_1",
+    "topology": "3_1",
+    "length": 237,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1UAK_A",
+    "cluster_rep": "1UAK_A|3_1",
+    "topology": "3_1",
+    "length": 274,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "6QQW_A",
+    "cluster_rep": "1UAK_A|3_1",
+    "topology": "3_1",
+    "length": 244,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3B1B_A",
+    "cluster_rep": "3B1B_A|3_1",
+    "topology": "3_1",
+    "length": 377,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3V5U_A",
+    "cluster_rep": "3V5U_A|3_1",
+    "topology": "3_1",
+    "length": 320,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1BY7_A",
+    "cluster_rep": "1BY7_A|3_1",
+    "topology": "3_1",
+    "length": 382,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4H6V_A",
+    "cluster_rep": "4H6V_A|3_1",
+    "topology": "3_1",
+    "length": 306,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3DCM_X",
+    "cluster_rep": "3DCM_X|3_1",
+    "topology": "3_1",
+    "length": 192,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4JWH_A",
+    "cluster_rep": "4JWH_A|3_1",
+    "topology": "3_1",
+    "length": 313,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4FMW_A",
+    "cluster_rep": "4JWH_A|3_1",
+    "topology": "3_1",
+    "length": 197,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4K1C_A",
+    "cluster_rep": "4K1C_A|3_1",
+    "topology": "3_1",
+    "length": 421,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4KJR_A",
+    "cluster_rep": "4K1C_A|3_1",
+    "topology": "3_1",
+    "length": 351,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1CMX_A",
+    "cluster_rep": "1CMX_A|3_1",
+    "topology": "3_1",
+    "length": 76,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4KPP_A",
+    "cluster_rep": "4KPP_A|3_1",
+    "topology": "3_1",
+    "length": 405,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4L69_A",
+    "cluster_rep": "4L69_A|3_1",
+    "topology": "3_1",
+    "length": 263,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4L7I_A",
+    "cluster_rep": "4L7I_A|3_1",
+    "topology": "3_1",
+    "length": 407,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4LRV_A",
+    "cluster_rep": "4LRV_A|3_1",
+    "topology": "3_1",
+    "length": 109,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1ZJR_A",
+    "cluster_rep": "1ZJR_A|3_1",
+    "topology": "3_1",
+    "length": 211,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1V2X_A",
+    "cluster_rep": "1ZJR_A|3_1",
+    "topology": "3_1",
+    "length": 194,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3GYQ_A",
+    "cluster_rep": "3GYQ_A|3_1",
+    "topology": "3_1",
+    "length": 272,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3IC6_A",
+    "cluster_rep": "3IC6_A|3_1",
+    "topology": "3_1",
+    "length": 223,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1F48_A",
+    "cluster_rep": "1F48_A|3_1",
+    "topology": "3_1",
+    "length": 589,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1GZ0_A",
+    "cluster_rep": "1GZ0_A|3_1",
+    "topology": "3_1",
+    "length": 253,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2HA8_A",
+    "cluster_rep": "2HA8_A|3_1",
+    "topology": "3_1",
+    "length": 184,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3L8U_A",
+    "cluster_rep": "3L8U_A|3_1",
+    "topology": "3_1",
+    "length": 182,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1J85_A",
+    "cluster_rep": "3L8U_A|3_1",
+    "topology": "3_1",
+    "length": 160,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2K0A_A",
+    "cluster_rep": "2K0A_A|3_1",
+    "topology": "3_1",
+    "length": 109,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1JS1_X",
+    "cluster_rep": "1JS1_X|3_1",
+    "topology": "3_1",
+    "length": 324,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3MLG_A",
+    "cluster_rep": "3MLG_A|3_1",
+    "topology": "3_1",
+    "length": 189,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1K3R_A",
+    "cluster_rep": "1K3R_A|3_1",
+    "topology": "3_1",
+    "length": 268,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2O3A_A",
+    "cluster_rep": "2O3A_A|3_1",
+    "topology": "3_1",
+    "length": 178,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3MT5_A",
+    "cluster_rep": "3MT5_A|3_1",
+    "topology": "3_1",
+    "length": 726,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2QMM_A",
+    "cluster_rep": "2QMM_A|3_1",
+    "topology": "3_1",
+    "length": 197,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2QWV_A",
+    "cluster_rep": "2QWV_A|3_1",
+    "topology": "3_1",
+    "length": 208,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3O0P_A",
+    "cluster_rep": "3O0P_A|3_1",
+    "topology": "3_1",
+    "length": 216,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3O7B_A",
+    "cluster_rep": "3O7B_A|3_1",
+    "topology": "3_1",
+    "length": 244,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3BBD_A",
+    "cluster_rep": "3O7B_A|3_1",
+    "topology": "3_1",
+    "length": 205,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2RH3_A",
+    "cluster_rep": "2RH3_A|3_1",
+    "topology": "3_1",
+    "length": 121,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2V3J_A",
+    "cluster_rep": "2V3J_A|3_1",
+    "topology": "3_1",
+    "length": 258,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1NS5_A",
+    "cluster_rep": "1NS5_A|3_1",
+    "topology": "3_1",
+    "length": 155,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1NXZ_A",
+    "cluster_rep": "1NXZ_A|3_1",
+    "topology": "3_1",
+    "length": 246,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "3SIG_A",
+    "cluster_rep": "3SIG_A|3_1",
+    "topology": "3_1",
+    "length": 277,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2YFK_A",
+    "cluster_rep": "2YFK_A|3_1",
+    "topology": "3_1",
+    "length": 418,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4CHJ_A",
+    "cluster_rep": "4CHJ_A|4_1",
+    "topology": "4_1",
+    "length": 164,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "4GW9_A",
+    "cluster_rep": "4GW9_A|4_1",
+    "topology": "4_1",
+    "length": 655,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "1ZTU_A",
+    "cluster_rep": "4GW9_A|4_1",
+    "topology": "4_1",
+    "length": 341,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "2VEA_A",
+    "cluster_rep": "4GW9_A|4_1",
+    "topology": "4_1",
+    "length": 520,
+    "source": "KnotProt2.0_nr_probab+RCSB"
+  },
+  {
+    "id": "11VC_A",
+    "cluster_rep": "11VC_A|0_1",
+    "topology": "0_1",
+    "length": 735,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1D",
+    "cluster_rep": "10PX_1D|0_1",
+    "topology": "0_1",
+    "length": 276,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_K",
+    "cluster_rep": "10PX_1D|0_1",
+    "topology": "0_1",
+    "length": 273,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_A",
+    "cluster_rep": "10PX_1D|0_1",
+    "topology": "0_1",
+    "length": 241,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10UX_A",
+    "cluster_rep": "10UX_A|0_1",
+    "topology": "0_1",
+    "length": 167,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10UW_A",
+    "cluster_rep": "10UX_A|0_1",
+    "topology": "0_1",
+    "length": 160,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11GY_B",
+    "cluster_rep": "11GY_B|0_1",
+    "topology": "0_1",
+    "length": 273,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11GV_B",
+    "cluster_rep": "11GY_B|0_1",
+    "topology": "0_1",
+    "length": 260,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13FC_A",
+    "cluster_rep": "13FC_A|0_1",
+    "topology": "0_1",
+    "length": 95,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZB_B",
+    "cluster_rep": "10ZB_B|0_1",
+    "topology": "0_1",
+    "length": 405,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CT_A",
+    "cluster_rep": "13CT_A|0_1",
+    "topology": "0_1",
+    "length": 111,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QM_g",
+    "cluster_rep": "10QM_g|0_1",
+    "topology": "0_1",
+    "length": 62,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12FA_A",
+    "cluster_rep": "12FA_A|0_1",
+    "topology": "0_1",
+    "length": 104,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_L",
+    "cluster_rep": "10YE_L|0_1",
+    "topology": "0_1",
+    "length": 208,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QM_Q",
+    "cluster_rep": "10QM_Q|0_1",
+    "topology": "0_1",
+    "length": 134,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10FS_A",
+    "cluster_rep": "10FS_A|0_1",
+    "topology": "0_1",
+    "length": 172,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_R",
+    "cluster_rep": "10ZD_R|0_1",
+    "topology": "0_1",
+    "length": 142,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_dd",
+    "cluster_rep": "11IQ_dd|0_1",
+    "topology": "0_1",
+    "length": 147,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_23",
+    "cluster_rep": "11IQ_23|0_1",
+    "topology": "0_1",
+    "length": 139,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_s",
+    "cluster_rep": "11IQ_s|0_1",
+    "topology": "0_1",
+    "length": 196,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_C",
+    "cluster_rep": "10YE_C|0_1",
+    "topology": "0_1",
+    "length": 108,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PS_A",
+    "cluster_rep": "10PS_A|0_1",
+    "topology": "0_1",
+    "length": 558,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PA_A",
+    "cluster_rep": "10PS_A|0_1",
+    "topology": "0_1",
+    "length": 321,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10UR_A",
+    "cluster_rep": "10UR_A|0_1",
+    "topology": "0_1",
+    "length": 232,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_TT",
+    "cluster_rep": "11IQ_TT|0_1",
+    "topology": "0_1",
+    "length": 75,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "14AB_A",
+    "cluster_rep": "14AB_A|0_1",
+    "topology": "0_1",
+    "length": 169,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10CX_A",
+    "cluster_rep": "10CX_A|0_1",
+    "topology": "0_1",
+    "length": 179,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QM_l",
+    "cluster_rep": "10QM_l|0_1",
+    "topology": "0_1",
+    "length": 64,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZG_A",
+    "cluster_rep": "10ZG_A|0_1",
+    "topology": "0_1",
+    "length": 398,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_n",
+    "cluster_rep": "10ZD_n|0_1",
+    "topology": "0_1",
+    "length": 179,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12IT_B",
+    "cluster_rep": "12IT_B|0_1",
+    "topology": "0_1",
+    "length": 273,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11LJ_A",
+    "cluster_rep": "11LJ_A|0_1",
+    "topology": "0_1",
+    "length": 386,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12PG_E",
+    "cluster_rep": "12PG_E|0_1",
+    "topology": "0_1",
+    "length": 323,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_17",
+    "cluster_rep": "11IQ_17|0_1",
+    "topology": "0_1",
+    "length": 183,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12LG_A",
+    "cluster_rep": "12LG_A|0_1",
+    "topology": "0_1",
+    "length": 422,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12AL_A",
+    "cluster_rep": "12AL_A|0_1",
+    "topology": "0_1",
+    "length": 439,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_14",
+    "cluster_rep": "11IQ_14|0_1",
+    "topology": "0_1",
+    "length": 138,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_c",
+    "cluster_rep": "12DM_c|0_1",
+    "topology": "0_1",
+    "length": 89,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1p",
+    "cluster_rep": "10PX_1p|0_1",
+    "topology": "0_1",
+    "length": 88,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_x",
+    "cluster_rep": "10PX_1p|0_1",
+    "topology": "0_1",
+    "length": 82,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_L9",
+    "cluster_rep": "11IQ_L9|0_1",
+    "topology": "0_1",
+    "length": 190,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_E",
+    "cluster_rep": "11IQ_L9|0_1",
+    "topology": "0_1",
+    "length": 178,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1V",
+    "cluster_rep": "10PX_1V|0_1",
+    "topology": "0_1",
+    "length": 101,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12SS_A",
+    "cluster_rep": "12SS_A|0_1",
+    "topology": "0_1",
+    "length": 204,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1Q",
+    "cluster_rep": "10PX_1Q|0_1",
+    "topology": "0_1",
+    "length": 141,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10GF_E",
+    "cluster_rep": "10GF_E|0_1",
+    "topology": "0_1",
+    "length": 523,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11GY_A",
+    "cluster_rep": "11GY_A|0_1",
+    "topology": "0_1",
+    "length": 316,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13GK_A",
+    "cluster_rep": "11GY_A|0_1",
+    "topology": "0_1",
+    "length": 298,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IR_A",
+    "cluster_rep": "11IR_A|0_1",
+    "topology": "0_1",
+    "length": 488,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11AP_A",
+    "cluster_rep": "11AP_A|0_1",
+    "topology": "0_1",
+    "length": 358,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_ee",
+    "cluster_rep": "11IQ_ee|0_1",
+    "topology": "0_1",
+    "length": 109,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_Q",
+    "cluster_rep": "12DM_Q|0_1",
+    "topology": "0_1",
+    "length": 151,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10LI_A",
+    "cluster_rep": "10LI_A|0_1",
+    "topology": "0_1",
+    "length": 478,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_VV",
+    "cluster_rep": "11IQ_VV|0_1",
+    "topology": "0_1",
+    "length": 83,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13LD_A",
+    "cluster_rep": "13LD_A|0_1",
+    "topology": "0_1",
+    "length": 388,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13GN_A",
+    "cluster_rep": "13GN_A|0_1",
+    "topology": "0_1",
+    "length": 262,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1T",
+    "cluster_rep": "10PX_1T|0_1",
+    "topology": "0_1",
+    "length": 146,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_X",
+    "cluster_rep": "10PX_1T|0_1",
+    "topology": "0_1",
+    "length": 115,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ED_A",
+    "cluster_rep": "10ED_A|0_1",
+    "topology": "0_1",
+    "length": 606,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_T",
+    "cluster_rep": "10ZD_T|0_1",
+    "topology": "0_1",
+    "length": 144,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_38",
+    "cluster_rep": "11IQ_38|0_1",
+    "topology": "0_1",
+    "length": 69,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_22",
+    "cluster_rep": "11IQ_22|0_1",
+    "topology": "0_1",
+    "length": 99,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1e",
+    "cluster_rep": "10PX_1e|0_1",
+    "topology": "0_1",
+    "length": 162,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PJ_A",
+    "cluster_rep": "10PJ_A|0_1",
+    "topology": "0_1",
+    "length": 316,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_LL",
+    "cluster_rep": "11IQ_LL|0_1",
+    "topology": "0_1",
+    "length": 144,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1m",
+    "cluster_rep": "11IQ_LL|0_1",
+    "topology": "0_1",
+    "length": 126,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_u",
+    "cluster_rep": "11IQ_LL|0_1",
+    "topology": "0_1",
+    "length": 118,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10XK_A",
+    "cluster_rep": "10XK_A|0_1",
+    "topology": "0_1",
+    "length": 90,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_T",
+    "cluster_rep": "12DM_T|0_1",
+    "topology": "0_1",
+    "length": 83,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12AJ_B",
+    "cluster_rep": "12AJ_B|0_1",
+    "topology": "0_1",
+    "length": 230,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_CC",
+    "cluster_rep": "11IQ_CC|0_1",
+    "topology": "0_1",
+    "length": 96,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_34",
+    "cluster_rep": "11IQ_34|0_1",
+    "topology": "0_1",
+    "length": 114,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11GH_B",
+    "cluster_rep": "11GH_B|0_1",
+    "topology": "0_1",
+    "length": 138,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12UX_A",
+    "cluster_rep": "12UX_A|0_1",
+    "topology": "0_1",
+    "length": 462,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_42",
+    "cluster_rep": "11IQ_42|0_1",
+    "topology": "0_1",
+    "length": 104,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12BG_A",
+    "cluster_rep": "12BG_A|0_1",
+    "topology": "0_1",
+    "length": 716,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12EZ_A",
+    "cluster_rep": "12EZ_A|0_1",
+    "topology": "0_1",
+    "length": 253,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11WX_A",
+    "cluster_rep": "11WX_A|0_1",
+    "topology": "0_1",
+    "length": 253,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10WY_A",
+    "cluster_rep": "10WY_A|0_1",
+    "topology": "0_1",
+    "length": 132,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10XD_A",
+    "cluster_rep": "10WY_A|0_1",
+    "topology": "0_1",
+    "length": 93,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10XL_A",
+    "cluster_rep": "10WY_A|0_1",
+    "topology": "0_1",
+    "length": 89,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11KO_A",
+    "cluster_rep": "11KO_A|0_1",
+    "topology": "0_1",
+    "length": 541,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11LH_A",
+    "cluster_rep": "11LH_A|0_1",
+    "topology": "0_1",
+    "length": 449,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11LJ_C",
+    "cluster_rep": "11LJ_C|0_1",
+    "topology": "0_1",
+    "length": 170,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_cc",
+    "cluster_rep": "11IQ_cc|0_1",
+    "topology": "0_1",
+    "length": 118,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10IA_A",
+    "cluster_rep": "10IA_A|0_1",
+    "topology": "0_1",
+    "length": 297,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QR_A",
+    "cluster_rep": "10QR_A|0_1",
+    "topology": "0_1",
+    "length": 806,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13LV_A",
+    "cluster_rep": "13LV_A|0_1",
+    "topology": "0_1",
+    "length": 293,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10KE_A",
+    "cluster_rep": "10KE_A|0_1",
+    "topology": "0_1",
+    "length": 348,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CH_A",
+    "cluster_rep": "13CH_A|0_1",
+    "topology": "0_1",
+    "length": 344,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_A",
+    "cluster_rep": "10YE_A|0_1",
+    "topology": "0_1",
+    "length": 97,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10RC_A",
+    "cluster_rep": "10RC_A|0_1",
+    "topology": "0_1",
+    "length": 143,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_S9",
+    "cluster_rep": "11IQ_S9|0_1",
+    "topology": "0_1",
+    "length": 185,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10UH_A",
+    "cluster_rep": "10UH_A|0_1",
+    "topology": "0_1",
+    "length": 409,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11CF_A",
+    "cluster_rep": "11CF_A|0_1",
+    "topology": "0_1",
+    "length": 146,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "134L_A",
+    "cluster_rep": "134L_A|0_1",
+    "topology": "0_1",
+    "length": 130,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "135L_A",
+    "cluster_rep": "134L_A|0_1",
+    "topology": "0_1",
+    "length": 129,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_v",
+    "cluster_rep": "12DM_v|0_1",
+    "topology": "0_1",
+    "length": 101,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10GM_D",
+    "cluster_rep": "10GM_D|0_1",
+    "topology": "0_1",
+    "length": 125,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_D",
+    "cluster_rep": "10GM_D|0_1",
+    "topology": "0_1",
+    "length": 93,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11SE_A",
+    "cluster_rep": "11SE_A|0_1",
+    "topology": "0_1",
+    "length": 248,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_30",
+    "cluster_rep": "11IQ_30|0_1",
+    "topology": "0_1",
+    "length": 114,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12HG_A",
+    "cluster_rep": "12HG_A|0_1",
+    "topology": "0_1",
+    "length": 79,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11CM_A",
+    "cluster_rep": "11CM_A|0_1",
+    "topology": "0_1",
+    "length": 184,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11TE_A",
+    "cluster_rep": "11TE_A|0_1",
+    "topology": "0_1",
+    "length": 227,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_u",
+    "cluster_rep": "11IQ_u|0_1",
+    "topology": "0_1",
+    "length": 217,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_D",
+    "cluster_rep": "10ZD_D|0_1",
+    "topology": "0_1",
+    "length": 241,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_EB",
+    "cluster_rep": "11IQ_EB|0_1",
+    "topology": "0_1",
+    "length": 375,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10OH_A",
+    "cluster_rep": "10OH_A|0_1",
+    "topology": "0_1",
+    "length": 552,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10GM_B",
+    "cluster_rep": "10GM_B|0_1",
+    "topology": "0_1",
+    "length": 102,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1t",
+    "cluster_rep": "10PX_1t|0_1",
+    "topology": "0_1",
+    "length": 106,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10VC_B",
+    "cluster_rep": "10VC_B|0_1",
+    "topology": "0_1",
+    "length": 86,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11VD_B",
+    "cluster_rep": "11VD_B|0_1",
+    "topology": "0_1",
+    "length": 180,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11UZ_B",
+    "cluster_rep": "11VD_B|0_1",
+    "topology": "0_1",
+    "length": 180,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13RZ_A",
+    "cluster_rep": "13RZ_A|0_1",
+    "topology": "0_1",
+    "length": 78,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QM_f",
+    "cluster_rep": "10QM_f|0_1",
+    "topology": "0_1",
+    "length": 77,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10GM_J",
+    "cluster_rep": "10GM_J|0_1",
+    "topology": "0_1",
+    "length": 147,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_K",
+    "cluster_rep": "10GM_J|0_1",
+    "topology": "0_1",
+    "length": 71,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YE_J",
+    "cluster_rep": "10GM_J|0_1",
+    "topology": "0_1",
+    "length": 76,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_AS",
+    "cluster_rep": "11IQ_AS|0_1",
+    "topology": "0_1",
+    "length": 213,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_2",
+    "cluster_rep": "10ZD_2|0_1",
+    "topology": "0_1",
+    "length": 87,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1q",
+    "cluster_rep": "10PX_1q|0_1",
+    "topology": "0_1",
+    "length": 105,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_y",
+    "cluster_rep": "10PX_1q|0_1",
+    "topology": "0_1",
+    "length": 84,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_L",
+    "cluster_rep": "10ZD_L|0_1",
+    "topology": "0_1",
+    "length": 209,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1E",
+    "cluster_rep": "10ZD_L|0_1",
+    "topology": "0_1",
+    "length": 206,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10OR_B",
+    "cluster_rep": "10OR_B|0_1",
+    "topology": "0_1",
+    "length": 122,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10GF_G",
+    "cluster_rep": "10GF_G|0_1",
+    "topology": "0_1",
+    "length": 322,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_V",
+    "cluster_rep": "12DM_V|0_1",
+    "topology": "0_1",
+    "length": 66,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_L4",
+    "cluster_rep": "11IQ_L4|0_1",
+    "topology": "0_1",
+    "length": 362,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13TE_A",
+    "cluster_rep": "13TE_A|0_1",
+    "topology": "0_1",
+    "length": 97,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_x",
+    "cluster_rep": "12DM_x|0_1",
+    "topology": "0_1",
+    "length": 74,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_U",
+    "cluster_rep": "12DM_U|0_1",
+    "topology": "0_1",
+    "length": 118,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_PP",
+    "cluster_rep": "11IQ_PP|0_1",
+    "topology": "0_1",
+    "length": 83,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11NQ_A",
+    "cluster_rep": "11NQ_A|0_1",
+    "topology": "0_1",
+    "length": 187,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11NY_A",
+    "cluster_rep": "11NQ_A|0_1",
+    "topology": "0_1",
+    "length": 176,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13EE_A",
+    "cluster_rep": "13EE_A|0_1",
+    "topology": "0_1",
+    "length": 161,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_E",
+    "cluster_rep": "10ZD_E|0_1",
+    "topology": "0_1",
+    "length": 233,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_W",
+    "cluster_rep": "12DM_W|0_1",
+    "topology": "0_1",
+    "length": 70,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "14CK_A",
+    "cluster_rep": "14CK_A|0_1",
+    "topology": "0_1",
+    "length": 447,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12NP_A",
+    "cluster_rep": "12NP_A|0_1",
+    "topology": "0_1",
+    "length": 109,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_S5",
+    "cluster_rep": "11IQ_S5|0_1",
+    "topology": "0_1",
+    "length": 191,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_26",
+    "cluster_rep": "11IQ_26|0_1",
+    "topology": "0_1",
+    "length": 134,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_N",
+    "cluster_rep": "10ZD_N|0_1",
+    "topology": "0_1",
+    "length": 179,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "14UH_A",
+    "cluster_rep": "14UH_A|0_1",
+    "topology": "0_1",
+    "length": 379,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13FV_A",
+    "cluster_rep": "13FV_A|0_1",
+    "topology": "0_1",
+    "length": 315,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZJ_A",
+    "cluster_rep": "10ZJ_A|0_1",
+    "topology": "0_1",
+    "length": 410,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_31",
+    "cluster_rep": "11IQ_31|0_1",
+    "topology": "0_1",
+    "length": 107,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_21",
+    "cluster_rep": "11IQ_21|0_1",
+    "topology": "0_1",
+    "length": 159,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10CY_C",
+    "cluster_rep": "10CY_C|0_1",
+    "topology": "0_1",
+    "length": 95,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_DD",
+    "cluster_rep": "11IQ_DD|0_1",
+    "topology": "0_1",
+    "length": 151,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_s",
+    "cluster_rep": "11IQ_DD|0_1",
+    "topology": "0_1",
+    "length": 114,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10QV_A",
+    "cluster_rep": "10QV_A|0_1",
+    "topology": "0_1",
+    "length": 294,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YM_A",
+    "cluster_rep": "10YM_A|0_1",
+    "topology": "0_1",
+    "length": 232,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CH_V",
+    "cluster_rep": "13CH_V|0_1",
+    "topology": "0_1",
+    "length": 163,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11KP_A",
+    "cluster_rep": "11KP_A|0_1",
+    "topology": "0_1",
+    "length": 172,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12TB_A",
+    "cluster_rep": "12TB_A|0_1",
+    "topology": "0_1",
+    "length": 146,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10XN_A",
+    "cluster_rep": "10XN_A|0_1",
+    "topology": "0_1",
+    "length": 238,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10KU_A",
+    "cluster_rep": "10KU_A|0_1",
+    "topology": "0_1",
+    "length": 232,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13AL_A",
+    "cluster_rep": "13AL_A|0_1",
+    "topology": "0_1",
+    "length": 223,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_Q",
+    "cluster_rep": "11IQ_Q|0_1",
+    "topology": "0_1",
+    "length": 188,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1s",
+    "cluster_rep": "10PX_1s|0_1",
+    "topology": "0_1",
+    "length": 93,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11RN_A",
+    "cluster_rep": "11RN_A|0_1",
+    "topology": "0_1",
+    "length": 637,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11BA_A",
+    "cluster_rep": "11BA_A|0_1",
+    "topology": "0_1",
+    "length": 124,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "117E_A",
+    "cluster_rep": "117E_A|0_1",
+    "topology": "0_1",
+    "length": 286,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CH_Z",
+    "cluster_rep": "13CH_Z|0_1",
+    "topology": "0_1",
+    "length": 62,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13BB_A",
+    "cluster_rep": "13BB_A|0_1",
+    "topology": "0_1",
+    "length": 558,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11QF_A",
+    "cluster_rep": "11QF_A|0_1",
+    "topology": "0_1",
+    "length": 302,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12EW_A",
+    "cluster_rep": "12EW_A|0_1",
+    "topology": "0_1",
+    "length": 377,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10WC_A",
+    "cluster_rep": "10WC_A|0_1",
+    "topology": "0_1",
+    "length": 326,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12UM_A",
+    "cluster_rep": "12UM_A|0_1",
+    "topology": "0_1",
+    "length": 66,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_11",
+    "cluster_rep": "10PX_11|0_1",
+    "topology": "0_1",
+    "length": 98,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1o",
+    "cluster_rep": "10PX_1o|0_1",
+    "topology": "0_1",
+    "length": 89,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10HM_A",
+    "cluster_rep": "10HM_A|0_1",
+    "topology": "0_1",
+    "length": 370,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10UY_A",
+    "cluster_rep": "10UY_A|0_1",
+    "topology": "0_1",
+    "length": 180,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_j",
+    "cluster_rep": "12DM_j|0_1",
+    "topology": "0_1",
+    "length": 130,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_bb",
+    "cluster_rep": "11IQ_bb|0_1",
+    "topology": "0_1",
+    "length": 199,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IZ_A",
+    "cluster_rep": "11IZ_A|0_1",
+    "topology": "0_1",
+    "length": 612,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1O",
+    "cluster_rep": "10PX_1O|0_1",
+    "topology": "0_1",
+    "length": 122,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_L3",
+    "cluster_rep": "11IQ_L3|0_1",
+    "topology": "0_1",
+    "length": 394,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_3",
+    "cluster_rep": "10ZD_3|0_1",
+    "topology": "0_1",
+    "length": 71,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_12",
+    "cluster_rep": "10PX_12|0_1",
+    "topology": "0_1",
+    "length": 72,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1f",
+    "cluster_rep": "10PX_1f|0_1",
+    "topology": "0_1",
+    "length": 101,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13CH_B",
+    "cluster_rep": "13CH_B|0_1",
+    "topology": "0_1",
+    "length": 510,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_1j",
+    "cluster_rep": "10PX_1j|0_1",
+    "topology": "0_1",
+    "length": 105,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11NE_B",
+    "cluster_rep": "11NE_B|0_1",
+    "topology": "0_1",
+    "length": 522,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_v",
+    "cluster_rep": "11IQ_v|0_1",
+    "topology": "0_1",
+    "length": 857,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10HA_A",
+    "cluster_rep": "10HA_A|0_1",
+    "topology": "0_1",
+    "length": 256,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_e",
+    "cluster_rep": "12DM_e|0_1",
+    "topology": "0_1",
+    "length": 220,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12KJ_A",
+    "cluster_rep": "12KJ_A|0_1",
+    "topology": "0_1",
+    "length": 510,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_AA",
+    "cluster_rep": "11IQ_AA|0_1",
+    "topology": "0_1",
+    "length": 313,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10TC_A",
+    "cluster_rep": "11IQ_AA|0_1",
+    "topology": "0_1",
+    "length": 304,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_GG",
+    "cluster_rep": "11IQ_GG|0_1",
+    "topology": "0_1",
+    "length": 135,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_n",
+    "cluster_rep": "11IQ_GG|0_1",
+    "topology": "0_1",
+    "length": 130,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZD_W",
+    "cluster_rep": "10ZD_W|0_1",
+    "topology": "0_1",
+    "length": 117,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12AK_A",
+    "cluster_rep": "12AK_A|0_1",
+    "topology": "0_1",
+    "length": 133,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_20",
+    "cluster_rep": "11IQ_20|0_1",
+    "topology": "0_1",
+    "length": 176,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12E8_L",
+    "cluster_rep": "12E8_L|0_1",
+    "topology": "0_1",
+    "length": 214,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10OR_T",
+    "cluster_rep": "12E8_L|0_1",
+    "topology": "0_1",
+    "length": 108,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11KR_J",
+    "cluster_rep": "11KR_J|0_1",
+    "topology": "0_1",
+    "length": 232,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12PG_C",
+    "cluster_rep": "11KR_J|0_1",
+    "topology": "0_1",
+    "length": 123,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10ZO_A",
+    "cluster_rep": "11KR_J|0_1",
+    "topology": "0_1",
+    "length": 118,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10OR_G",
+    "cluster_rep": "11KR_J|0_1",
+    "topology": "0_1",
+    "length": 122,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10OR_S",
+    "cluster_rep": "11KR_J|0_1",
+    "topology": "0_1",
+    "length": 125,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13OO_A",
+    "cluster_rep": "13OO_A|0_1",
+    "topology": "0_1",
+    "length": 354,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10HO_A",
+    "cluster_rep": "10HO_A|0_1",
+    "topology": "0_1",
+    "length": 534,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10YV_A",
+    "cluster_rep": "10YV_A|0_1",
+    "topology": "0_1",
+    "length": 275,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11OS_A",
+    "cluster_rep": "11OS_A|0_1",
+    "topology": "0_1",
+    "length": 121,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12HP_A",
+    "cluster_rep": "12HP_A|0_1",
+    "topology": "0_1",
+    "length": 120,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_0",
+    "cluster_rep": "12DM_0|0_1",
+    "topology": "0_1",
+    "length": 380,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_d",
+    "cluster_rep": "12DM_d|0_1",
+    "topology": "0_1",
+    "length": 93,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10LZ_P",
+    "cluster_rep": "10LZ_P|0_1",
+    "topology": "0_1",
+    "length": 377,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12EM_A",
+    "cluster_rep": "12EM_A|0_1",
+    "topology": "0_1",
+    "length": 433,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_36",
+    "cluster_rep": "11IQ_36|0_1",
+    "topology": "0_1",
+    "length": 102,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_11",
+    "cluster_rep": "11IQ_11|0_1",
+    "topology": "0_1",
+    "length": 170,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10CZ_A",
+    "cluster_rep": "10CZ_A|0_1",
+    "topology": "0_1",
+    "length": 151,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_F",
+    "cluster_rep": "10CZ_A|0_1",
+    "topology": "0_1",
+    "length": 120,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_S6",
+    "cluster_rep": "11IQ_S6|0_1",
+    "topology": "0_1",
+    "length": 237,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_15",
+    "cluster_rep": "11IQ_15|0_1",
+    "topology": "0_1",
+    "length": 203,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "13FR_A",
+    "cluster_rep": "13FR_A|0_1",
+    "topology": "0_1",
+    "length": 228,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10KA_A",
+    "cluster_rep": "10KA_A|0_1",
+    "topology": "0_1",
+    "length": 401,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "12DM_P",
+    "cluster_rep": "12DM_P|0_1",
+    "topology": "0_1",
+    "length": 116,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10US_A",
+    "cluster_rep": "10US_A|0_1",
+    "topology": "0_1",
+    "length": 234,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11IQ_L7",
+    "cluster_rep": "11IQ_L7|0_1",
+    "topology": "0_1",
+    "length": 253,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "10PX_18",
+    "cluster_rep": "10PX_18|0_1",
+    "topology": "0_1",
+    "length": 65,
+    "source": "local_bioknot_1500_0_1"
+  },
+  {
+    "id": "11EK_A",
+    "cluster_rep": "11EK_A|0_1",
+    "topology": "0_1",
+    "length": 120,
+    "source": "local_bioknot_1500_0_1"
+  }
+]
