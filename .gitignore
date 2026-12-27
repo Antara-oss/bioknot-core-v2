@@ -26,3 +26,5 @@ data/clean_knot_panel.json
 data/clean_panel/*.txt
 data/clean_panel/*.gz
 data/clean_panel/*.fasta
+data/clean_panel/clustered_30id_splits.json
+data/clean_panel/mmseqs_30id_clu_cluster.tsv
