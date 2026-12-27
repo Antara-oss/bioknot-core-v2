@@ -204,7 +204,7 @@ export default function BioKnotDashboard() {
         // Always run the live RARE_EXPANDED_703 stacking ensemble backend
         try {
           const API_BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://antara-oss-bioknot-core-api.hf.space').replace(/\/$/, '');
-          const callResp = await fetch(`${API_BASE}/gradio_api/call/predict`, {
+          const callResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ data: [cleanSeq] }),
@@ -212,7 +212,7 @@ export default function BioKnotDashboard() {
           let mlData: any = null;
           if (callResp.ok) {
             const { event_id } = await callResp.json();
-            const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict/${event_id}`);
+            const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot/${event_id}`);
             const sseText = await sseResp.text();
             const dataLine = sseText.split('\n').find((l) => l.startsWith('data:'));
             if (dataLine) {
