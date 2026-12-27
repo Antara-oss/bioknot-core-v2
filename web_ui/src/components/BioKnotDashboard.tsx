@@ -203,7 +203,7 @@ export default function BioKnotDashboard() {
 
         // Always run the live RARE_EXPANDED_703 stacking ensemble backend
         try {
-          const API_BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://antara-oss-bioknot-core-api.hf.space').replace(/\/$/, '');
+          const API_BASE = 'https://antara-oss-bioknot-core-api.hf.space';
           const callResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot_knot`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -301,7 +301,7 @@ export default function BioKnotDashboard() {
         } else {
           // Fallback: ESMFold upstream is unavailable (410), run live ESM-2 650M knot classification directly
           setStatusInfo('ESMFold 3D folding unavailable (HTTP 410). Running ESM-2 650M knot classification via Hugging Face ZeroGPU...');
-          const API_BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://antara-oss-bioknot-core-api.hf.space').replace(/\/$/, '');
+          const API_BASE = 'https://antara-oss-bioknot-core-api.hf.space';
           const callResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
