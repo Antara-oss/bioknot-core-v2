@@ -136,7 +136,7 @@ export default function BioKnotDashboard() {
   };
 
   const foldSequenceChunk = async (seq: string): Promise<string> => {
-    const response = await fetch('https://api.esmatlas.com/foldSequence/v1/pdb/', {
+    const response = await fetch('/api/fold', {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain' },
       body: seq,
