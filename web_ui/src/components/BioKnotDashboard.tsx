@@ -214,7 +214,7 @@ export default function BioKnotDashboard() {
             const { event_id } = await callResp.json();
             const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot/${event_id}`);
             const sseText = await sseResp.text();
-            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:'));
+            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:') && l.includes('{'));
             if (dataLine) {
               const parsed = JSON.parse(dataLine.slice(5).trim());
               const probs = parsed?.[0] || {};
@@ -311,7 +311,7 @@ export default function BioKnotDashboard() {
             const { event_id } = await callResp.json();
             const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot/${event_id}`);
             const sseText = await sseResp.text();
-            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:'));
+            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:') && l.includes('{'));
             if (dataLine) {
               const parsed = JSON.parse(dataLine.slice(5).trim());
               const probs = parsed?.[0] || {};
