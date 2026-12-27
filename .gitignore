@@ -20,3 +20,9 @@ models_v2_oof/
 .env
 .env.local
 *.tmp
+
+# Clean KnotProt panel downloads and intermediate FASTAs
+data/clean_knot_panel.json
+data/clean_panel/*.txt
+data/clean_panel/*.gz
+data/clean_panel/*.fasta
