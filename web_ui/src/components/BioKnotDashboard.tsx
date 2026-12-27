@@ -297,8 +297,43 @@ export default function BioKnotDashboard() {
           setPdbString(results[0].pdbData);
           render3DStructure(results[0].pdbData);
           setActiveReport(results[0].report);
+          setStatusInfo(`Completed topological domain segmentation across ${results.length} domains.`);
+        } else {
+          // Fallback: ESMFold upstream is unavailable (410), run live ESM-2 650M knot classification directly
+          setStatusInfo('ESMFold 3D folding unavailable (HTTP 410). Running ESM-2 650M knot classification via Hugging Face ZeroGPU...');
+          const API_BASE = (process.env.NEXT_PUBLIC_API_URL || 'https://antara-oss-bioknot-core-api.hf.space').replace(/\/$/, '');
+          const callResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ data: [cleanSeq] }),
+          });
+          if (callResp.ok) {
+            const { event_id } = await callResp.json();
+            const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot/${event_id}`);
+            const sseText = await sseResp.text();
+            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:'));
+            if (dataLine) {
+              const parsed = JSON.parse(dataLine.slice(5).trim());
+              const probs = parsed?.[0] || {};
+              const entries = Object.entries(probs).filter(([, v]) => typeof v === 'number') as [string, number][];
+              if (entries.length > 0) {
+                entries.sort((a, b) => b[1] - a[1]);
+                setActiveReport({
+                  predicted_knot: entries[0][0],
+                  confidence: entries[0][1],
+                  probabilities: probs,
+                  is_knotted: !entries[0][0].startsWith('0_1'),
+                  ml_source: 'ESM-2 650M (Hugging Face ZeroGPU)',
+                } as any);
+                setStatusInfo(`Classified sequence (${cleanSeq.length} AA) via ESM-2 650M ZeroGPU (3D folding skipped — ESMFold HTTP 410).`);
+              } else {
+                setStatusInfo('Classification completed, but no probabilities were returned.');
+              }
+            }
+          } else {
+            throw new Error(`ZeroGPU API error (Status ${callResp.status})`);
+          }
         }
-        setStatusInfo(`Completed topological domain segmentation across ${results.length} domains.`);
       }
     } catch (err: any) {
       console.error(err);
