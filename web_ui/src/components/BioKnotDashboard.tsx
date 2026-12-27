@@ -202,6 +202,7 @@ export default function BioKnotDashboard() {
         }
 
         // Always run the live RARE_EXPANDED_703 stacking ensemble backend
+        setStatusInfo("Running ESM-2 650M knot classification via /api/predict...");
         try {
           const callResp = await fetch('/api/predict', {
             method: 'POST',
@@ -242,8 +243,9 @@ export default function BioKnotDashboard() {
               (res as any).is_knotted = isKnotted;
             }
           }
-        } catch (e) {
+        } catch (e: any) {
           console.warn('ML backend fallback to WASM label:', e);
+          setStatusInfo(`ESM-2 /api/predict error: ${e?.message || 'Unknown error'}`);
         }
 
         setActiveReport(res);
