@@ -1,0 +1,172 @@
+{
+  "space_repo": "Antara-oss/bioknot-core-api",
+  "space_sha": "6aded80670bae5aa2d7c1514612dd0d6d620c14c",
+  "cases": [
+    {
+      "label": "1UBQ_A",
+      "expected": "0_1 (Unknot)",
+      "header": "1UBQ_1|Chain A|UBIQUITIN|Homo sapiens (9606)",
+      "length": 76,
+      "http_status": 200,
+      "predicted_argmax": "0_1 (Unknot)",
+      "probabilities": {
+        "0_1 (Unknot)": 0.952,
+        "3_1 (Trefoil)": 0.032,
+        "4_1 (Fig-8)": 0.004,
+        "5_2 (Complex)": 0.012
+      }
+    },
+    {
+      "label": "5C74_A",
+      "expected": "3_1 (Trefoil)",
+      "header": "5C74_1|Chains A, B|Protein arginine N-methyltransferase SFM1|Saccharomyces cerevisiae (559292)",
+      "length": 212,
+      "http_status": 200,
+      "predicted_argmax": "3_1 (Trefoil)",
+      "probabilities": {
+        "0_1 (Unknot)": 0.19,
+        "3_1 (Trefoil)": 0.806,
+        "4_1 (Fig-8)": 0.004,
+        "5_2 (Complex)": 0
+      }
+    },
+    {
+      "label": "4YBC_A",
+      "expected": "4_1 (Fig-8)",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "label": "6NJG_A",
+      "expected": "5_2 (Complex)",
+      "header": "6NJG_2|Chain B[auth C]|Polyubiquitin-B|Homo sapiens (9606)",
+      "length": 89,
+      "http_status": 200,
+      "predicted_argmax": "0_1 (Unknot)",
+      "probabilities": {
+        "0_1 (Unknot)": 0.818,
+        "3_1 (Trefoil)": 0.09,
+        "4_1 (Fig-8)": 0.052,
+        "5_2 (Complex)": 0.04
+      }
+    }
+  ],
+  "dataset_probe": {
+    "source": "bioknot_dataset.json",
+    "correct": 2,
+    "total": 8,
+    "cases": [
+      {
+        "id": "UNK_01",
+        "expected": "0_1 (Unknot)",
+        "length": 414,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": true,
+        "probabilities": {
+          "0_1 (Unknot)": 0.596,
+          "3_1 (Trefoil)": 0.268,
+          "4_1 (Fig-8)": 0.094,
+          "5_2 (Complex)": 0.042
+        }
+      },
+      {
+        "id": "UNK_02",
+        "expected": "0_1 (Unknot)",
+        "length": 138,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": true,
+        "probabilities": {
+          "0_1 (Unknot)": 0.722,
+          "3_1 (Trefoil)": 0.106,
+          "4_1 (Fig-8)": 0.122,
+          "5_2 (Complex)": 0.05
+        }
+      },
+      {
+        "id": "TRE_01",
+        "expected": "3_1 (Trefoil)",
+        "length": 181,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.6119,
+          "3_1 (Trefoil)": 0.1781,
+          "4_1 (Fig-8)": 0.108,
+          "5_2 (Complex)": 0.102
+        }
+      },
+      {
+        "id": "TRE_02",
+        "expected": "3_1 (Trefoil)",
+        "length": 142,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.5919,
+          "3_1 (Trefoil)": 0.1561,
+          "4_1 (Fig-8)": 0.114,
+          "5_2 (Complex)": 0.138
+        }
+      },
+      {
+        "id": "FIG_01",
+        "expected": "4_1 (Fig-8)",
+        "length": 189,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.968,
+          "3_1 (Trefoil)": 0.022,
+          "4_1 (Fig-8)": 0.008,
+          "5_2 (Complex)": 0.002
+        }
+      },
+      {
+        "id": "FIG_02",
+        "expected": "4_1 (Fig-8)",
+        "length": 140,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.5819,
+          "3_1 (Trefoil)": 0.1641,
+          "4_1 (Fig-8)": 0.136,
+          "5_2 (Complex)": 0.118
+        }
+      },
+      {
+        "id": "CMP_01",
+        "expected": "5_2 (Complex)",
+        "length": 422,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.612,
+          "3_1 (Trefoil)": 0.246,
+          "4_1 (Fig-8)": 0.1,
+          "5_2 (Complex)": 0.042
+        }
+      },
+      {
+        "id": "CMP_02",
+        "expected": "5_2 (Complex)",
+        "length": 191,
+        "http_status": 200,
+        "predicted_argmax": "0_1 (Unknot)",
+        "match": false,
+        "probabilities": {
+          "0_1 (Unknot)": 0.6259,
+          "3_1 (Trefoil)": 0.1701,
+          "4_1 (Fig-8)": 0.102,
+          "5_2 (Complex)": 0.102
+        }
+      }
+    ]
+  }
+}
