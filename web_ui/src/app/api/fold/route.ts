@@ -23,15 +23,28 @@ export async function POST(req: Request) {
       body: sequence,
     });
 
+    if (!resp.ok) {
+      return NextResponse.json(
+        {
+          warning: `ESMFold upstream returned HTTP ${resp.status}. Continuing with ESM-2 650M knot classification only.`,
+          pdb: null,
+        },
+        { status: 200 }
+      );
+    }
+
     const text = await resp.text();
     return new NextResponse(text, {
-      status: resp.status,
+      status: 200,
       headers: { 'Content-Type': 'text/plain' },
     });
   } catch (err: any) {
     return NextResponse.json(
-      { error: err?.message || 'ESMFold proxy request failed' },
-      { status: 500 }
+      {
+        warning: err?.message || 'ESMFold unavailable. Continuing with knot classification only.',
+        pdb: null,
+      },
+      { status: 200 }
     );
   }
 }
