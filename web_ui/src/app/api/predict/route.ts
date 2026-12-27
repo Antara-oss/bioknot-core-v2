@@ -7,7 +7,19 @@ const REQUIRED_CLASSES = [
   '5_2 (Complex)',
 ] as const;
 
+const VALID_AA_RE = /^[ACDEFGHIKLMNPQRSTVWY]+$/;
+const NO_STORE = { 'Cache-Control': 'no-store' };
+
 type ProbabilityMap = Record<(typeof REQUIRED_CLASSES)[number], number>;
+
+function normalizeSequence(raw: unknown): string {
+  if (typeof raw !== 'string') return '';
+  const withoutHeaders = raw
+    .split(/\r?\n/)
+    .filter((line) => !line.trim().startsWith('>'))
+    .join('');
+  return withoutHeaders.replace(/\s+/g, '').toUpperCase();
+}
 
 function extractValidProbabilities(payload: unknown): ProbabilityMap | null {
   if (!payload || typeof payload !== 'object') return null;
@@ -31,9 +43,15 @@ function extractValidProbabilities(payload: unknown): ProbabilityMap | null {
 export async function POST(req: Request) {
   try {
     const body = await req.json().catch(() => null);
-    const cleanSeq = typeof body?.sequence === 'string' ? body.sequence.trim() : '';
+    const cleanSeq = normalizeSequence(body?.sequence);
     if (!cleanSeq) {
-      return NextResponse.json({ error: 'Empty sequence' }, { status: 400 });
+      return NextResponse.json({ error: 'Empty sequence' }, { status: 400, headers: NO_STORE });
+    }
+    if (!VALID_AA_RE.test(cleanSeq)) {
+      return NextResponse.json(
+        { error: 'Invalid amino acid sequence (expected standard 20-AA alphabet)' },
+        { status: 400, headers: NO_STORE }
+      );
     }
 
     const API_BASE = 'https://antara-oss-bioknot-core-api.hf.space';
@@ -51,7 +69,7 @@ export async function POST(req: Request) {
     if (!callResp.ok) {
       return NextResponse.json(
         { error: `HF Space HTTP ${callResp.status}` },
-        { status: 502 }
+        { status: 502, headers: NO_STORE }
       );
     }
 
@@ -60,7 +78,7 @@ export async function POST(req: Request) {
     if (!eventId) {
       return NextResponse.json(
         { error: 'HF Space did not return an event_id' },
-        { status: 502 }
+        { status: 502, headers: NO_STORE }
       );
     }
 
@@ -71,7 +89,7 @@ export async function POST(req: Request) {
     if (!sseResp.ok) {
       return NextResponse.json(
         { error: `HF Space SSE HTTP ${sseResp.status}` },
-        { status: 502 }
+        { status: 502, headers: NO_STORE }
       );
     }
 
@@ -91,19 +109,28 @@ export async function POST(req: Request) {
         }
       }
       const isRateLimit = /quota|rate limit|429|too many requests/i.test(errMsg);
-      return NextResponse.json({ error: errMsg }, { status: isRateLimit ? 429 : 502 });
+      return NextResponse.json(
+        { error: errMsg },
+        { status: isRateLimit ? 429 : 502, headers: NO_STORE }
+      );
     }
 
     const dataLine = sseText.split('\n').find((l) => l.startsWith('data:') && l.includes('{'));
     if (!dataLine) {
-      return NextResponse.json({ error: 'No probabilities returned by HF Space' }, { status: 502 });
+      return NextResponse.json(
+        { error: 'No probabilities returned by HF Space' },
+        { status: 502, headers: NO_STORE }
+      );
     }
 
     let parsed: unknown;
     try {
       parsed = JSON.parse(dataLine.slice(5).trim());
     } catch {
-      return NextResponse.json({ error: 'Malformed JSON from HF Space' }, { status: 502 });
+      return NextResponse.json(
+        { error: 'Malformed JSON from HF Space' },
+        { status: 502, headers: NO_STORE }
+      );
     }
 
     const firstItem = Array.isArray(parsed) ? parsed[0] : parsed;
@@ -111,12 +138,15 @@ export async function POST(req: Request) {
     if (!probabilities) {
       return NextResponse.json(
         { error: 'Upstream returned an error or invalid probability distribution' },
-        { status: 502 }
+        { status: 502, headers: NO_STORE }
       );
     }
 
-    return NextResponse.json({ probabilities }, { status: 200 });
+    return NextResponse.json({ probabilities }, { status: 200, headers: NO_STORE });
   } catch (err: any) {
-    return NextResponse.json({ error: err?.message || 'Prediction proxy failed' }, { status: 500 });
+    return NextResponse.json(
+      { error: err?.message || 'Prediction proxy failed' },
+      { status: 500, headers: NO_STORE }
+    );
   }
 }
