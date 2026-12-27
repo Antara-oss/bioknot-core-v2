@@ -18,7 +18,7 @@ CORS(app)
 class BioKnotClassifier(nn.Module):
     def __init__(self, num_classes=4):
         super(BioKnotClassifier, self).__init__()
-        self.esm = EsmModel.from_pretrained("facebook/esm2_t6_8M_UR50D")
+        self.esm = EsmModel.from_pretrained("facebook/esm2_t33_650M_UR50D")
         
         for param in self.esm.parameters():
             param.requires_grad = False
@@ -45,15 +45,55 @@ class BioKnotClassifier(nn.Module):
         logits = self.fc(x)
         return logits
 
-print("[Backend Setup] Initializing ESM-2 Tokenizer & Fine-Tuned Model...")
-tokenizer = AutoTokenizer.from_pretrained("facebook/esm2_t6_8M_UR50D")
-native_model = BioKnotClassifier(num_classes=4)
+import joblib
+from transformers import EsmModel
 
-WEIGHTS_PATH = os.path.expanduser("~/bioknot_wasm/bioknot_native.pt")
-if os.path.exists(WEIGHTS_PATH):
-    print(f"[Backend Setup] Loading fine-tuned weights from {WEIGHTS_PATH}")
-    native_model.load_state_dict(torch.load(WEIGHTS_PATH, map_location=torch.device('cpu')))
-native_model.eval()
+class MLPBase(nn.Module):
+    def __init__(self, in_dim=480, num_classes=4):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(in_dim, 256),
+            nn.BatchNorm1d(256),
+            nn.ReLU(),
+            nn.Dropout(0.3),
+            nn.Linear(256, 64),
+            nn.ReLU(),
+            nn.Linear(64, num_classes),
+        )
+
+    def forward(self, x):
+        return self.net(x)
+
+print("[Backend Setup] Initializing ESM-2 Backbone & Stacking Ensemble (N=641)...")
+class PaperMLP(nn.Module):
+    def __init__(self, in_dim: int, num_classes: int = 4):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(in_dim, 256),
+            nn.BatchNorm1d(256),
+            nn.ReLU(),
+            nn.Dropout(0.3),
+            nn.Linear(256, 64),
+            nn.ReLU(),
+            nn.Linear(64, num_classes),
+        )
+    def forward(self, x):
+        return self.net(x)
+
+MODEL_DIR = os.path.expanduser("~/bioknot_wasm/models_paper")
+tokenizer = AutoTokenizer.from_pretrained("facebook/esm2_t33_650M_UR50D")
+esm_backbone = EsmModel.from_pretrained("facebook/esm2_t33_650M_UR50D")
+esm_backbone.eval()
+
+scaler = joblib.load(os.path.join(MODEL_DIR, "scaler.joblib"))
+rf_model = joblib.load(os.path.join(MODEL_DIR, "rf_base.joblib"))
+meta_model = joblib.load(os.path.join(MODEL_DIR, "meta_lr.joblib"))
+
+_ckpt = torch.load(os.path.join(MODEL_DIR, "mlp_paper.pt"), map_location="cpu", weights_only=True)
+mlp_model = PaperMLP(in_dim=_ckpt["in_dim"], num_classes=4)
+mlp_model.load_state_dict(_ckpt["state_dict"])
+mlp_model.eval()
+print(f"[Backend Setup] Loaded stacking ensemble artifacts from {MODEL_DIR}")
 
 # =====================================================================
 # UTILITIES: ESMAtlas API Fetcher with Exponential Backoff
@@ -198,20 +238,98 @@ def predict_custom():
     
     inputs = tokenizer(sequence, return_tensors="pt", truncation=True, max_length=MAX_LEN)
     with torch.no_grad():
-        logits = native_model(inputs["input_ids"], inputs["attention_mask"])
-        probs = torch.softmax(logits, dim=-1).squeeze().numpy()
+        out = esm_backbone(**inputs).last_hidden_state.squeeze(0)
+        emb = out[1:-1, :].mean(dim=0).numpy().reshape(1, -1).astype(np.float32)
+        emb_s = scaler.transform(emb)
+        p_mlp = torch.softmax(mlp_model(torch.tensor(emb_s, dtype=torch.float32)), dim=-1).numpy()
+        p_rf = rf_model.predict_proba(emb_s)
+        probs = meta_model.predict_proba(np.hstack([p_rf, p_mlp])).squeeze()
         pred_class = int(np.argmax(probs))
 
     class_map = {0: "Unknot (0_1)", 1: "Trefoil (3_1)", 2: "Figure-Eight (4_1)", 3: "Complex"}
 
     return jsonify({
-        "engine": "BioKnot Fine-Tuned Native AI",
+        "engine": "BioKnot Stacking Ensemble (ESM-2 + MLP + RF + LR)",
         "sequence_length": original_len,
         "evaluated_length": len(sequence),
         "predicted_knot": class_map.get(pred_class, "Unknown"),
         "confidence": float(probs[pred_class]),
         "probabilities": {class_map[i]: float(probs[i]) for i in range(4)}
     })
+
+
+def _keep_first_chain(pdb_text):
+    """Keep only ATOM/TER records for the first protein chain (e.g. Chain A)."""
+    first_chain = None
+    out = []
+    for line in pdb_text.splitlines():
+        if line.startswith("ATOM"):
+            ch = line[21]
+            if first_chain is None:
+                first_chain = ch
+            if ch == first_chain:
+                out.append(line)
+        elif line.startswith(("HEADER", "TITLE", "MODEL", "ENDMDL")):
+            out.append(line)
+        elif line.startswith("TER") and first_chain is not None:
+            out.append(line)
+            break
+    out.append("END")
+    return "\n".join(out) + "\n"
+
+@app.route('/fold_pdb', methods=['POST'])
+def fold_pdb_proxy():
+    import json as _json
+    import requests as _req
+
+    seq = request.get_data(as_text=True).strip().upper()
+    if not seq:
+        return "No sequence provided", 400
+
+    # 1. Exact match against local curated KnotProt+RCSB dataset
+    dataset_path = os.path.expanduser("~/bioknot_wasm/data/bioknot_rare_expanded_70id.json")
+    if os.path.exists(dataset_path):
+        try:
+            with open(dataset_path) as _f:
+                for rec in _json.load(_f):
+                    if rec.get("sequence", "").strip().upper() == seq and rec.get("pdb_id"):
+                        pdb_id = rec["pdb_id"].upper()
+                        r = _req.get(f"https://files.rcsb.org/download/{pdb_id}.pdb", timeout=30)
+                        if r.status_code == 200 and "ATOM" in r.text:
+                            print(f"[/fold_pdb] Served real RCSB structure for {pdb_id}")
+                            return _keep_first_chain(r.text), 200, {"Content-Type": "text/plain"}
+        except Exception as e:
+            print(f"[/fold_pdb] Local lookup error: {e}")
+
+    # 2. Fallback: RCSB PDB sequence search (returns closest real experimental PDB)
+    try:
+        search_payload = {
+            "query": {
+                "type": "terminal",
+                "service": "sequence",
+                "parameters": {
+                    "evalue_cutoff": 1.0,
+                    "identity_cutoff": 0.3,
+                    "sequence_type": "protein",
+                    "value": seq,
+                },
+            },
+            "return_type": "entry",
+            "request_options": {"paginate": {"start": 0, "rows": 1}},
+        }
+        sr = _req.post("https://search.rcsb.org/rcsbsearch/v2/query", json=search_payload, timeout=30)
+        if sr.status_code == 200:
+            hits = sr.json().get("result_set", [])
+            if hits:
+                pdb_id = hits[0]["identifier"].upper()
+                pr = _req.get(f"https://files.rcsb.org/download/{pdb_id}.pdb", timeout=30)
+                if pr.status_code == 200 and "ATOM" in pr.text:
+                    print(f"[/fold_pdb] Served nearest RCSB homolog {pdb_id}")
+                    return _keep_first_chain(pr.text), 200, {"Content-Type": "text/plain"}
+    except Exception as e:
+        print(f"[/fold_pdb] RCSB sequence search error: {e}")
+
+    return "No matching experimental PDB structure found (ESMFold v1 endpoint is retired by Meta).", 404
 
 if __name__ == '__main__':
     print("====================================================")

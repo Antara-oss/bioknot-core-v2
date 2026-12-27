@@ -1,11 +1,22 @@
+# Python / venv
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
 *.log
-*.pt
-*.bin
-.DS_Store
-target/
-react/
-node_modules/
-dist/
+*.bak
+np
+
+# Node / Next.js
+web_ui/node_modules/
+web_ui/.next/
+web_ui/out/
+
+# Large old tensors & backup model dirs
+data/res_embs_rare_703.pt
+models_backup_*/
+models_v2_oof/
+
+# Env / temp
+.env
+.env.local
+*.tmp
