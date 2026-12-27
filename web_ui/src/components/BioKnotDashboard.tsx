@@ -301,20 +301,15 @@ export default function BioKnotDashboard() {
         } else {
           // Fallback: ESMFold upstream is unavailable (410), run live ESM-2 650M knot classification directly
           setStatusInfo('ESMFold 3D folding unavailable (HTTP 410). Running ESM-2 650M knot classification via Hugging Face ZeroGPU...');
-          const API_BASE = 'https://antara-oss-bioknot-core-api.hf.space';
-          const callResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot`, {
+          const callResp = await fetch('/api/predict', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ data: [cleanSeq] }),
+            body: JSON.stringify({ sequence: cleanSeq }),
           });
-          if (callResp.ok) {
-            const { event_id } = await callResp.json();
-            const sseResp = await fetch(`${API_BASE}/gradio_api/call/predict_knot/${event_id}`);
-            const sseText = await sseResp.text();
-            const dataLine = sseText.split('\n').find((l) => l.startsWith('data:') && l.includes('{'));
-            if (dataLine) {
-              const parsed = JSON.parse(dataLine.slice(5).trim());
-              const probs = parsed?.[0] || {};
+          const payload = await callResp.json();
+          if (callResp.ok && payload.probabilities) {
+            const probs = payload.probabilities;
+            if (true) {
               const entries = Object.entries(probs).filter(([, v]) => typeof v === 'number') as [string, number][];
               if (entries.length > 0) {
                 entries.sort((a, b) => b[1] - a[1]);
@@ -331,7 +326,7 @@ export default function BioKnotDashboard() {
               }
             }
           } else {
-            throw new Error(`ZeroGPU API error (Status ${callResp.status})`);
+            throw new Error(payload.error || `ZeroGPU API error (Status ${callResp.status})`);
           }
         }
       }
